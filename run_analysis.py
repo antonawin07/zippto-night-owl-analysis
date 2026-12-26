@@ -238,7 +238,7 @@ FROM night_customers;
 """).fetchone()[0]
 print(f"\nQ8 (Night Repeat Rate %): {q8:.2f}%")
 
-# Q9: Refund Rate Night vs Day (vs Total GMV)
+
 q9 = con.execute("""
 WITH total_gmv_by_band AS (
     SELECT 
